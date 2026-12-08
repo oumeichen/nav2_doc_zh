@@ -1,0 +1,14 @@
+Nav2 Chinese Reference Documentation
+====================================
+
+This repository contains Chinese reference translations derived from:
+
+  Nav2 Documentation
+  https://docs.nav2.org/
+  Upstream project: https://github.com/ros-navigation/navigation2
+
+Images referenced via https://docs.nav2.org/_images/ remain hosted by the
+upstream documentation site.
+
+Please retain attribution to Open Navigation / Nav2 maintainers when
+redistributing translated materials.

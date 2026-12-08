@@ -1,0 +1,48 @@
+site_name: Nav2 中文参考文档
+site_description: ROS 2 Navigation (Nav2) 官方文档中文参考译文
+site_url: https://santasunray.github.io/nav2-docs-zh/
+repo_url: https://github.com/santaSunRay/nav2-docs-zh
+repo_name: santaSunRay/nav2-docs-zh
+
+docs_dir: docs
+site_dir: site
+
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.highlight
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.superfences
+  - pymdownx.highlight
+
+plugins:
+  - search
+
+nav:
+  - 首页: index.md
+  - Overview: overview.md
+  - Getting Started: getting-started/index.md
+  - Development Guides: development-guides/index.md
+  - Concepts: concepts/index.md
+  - Setup Guides: setup-guides/index.md
+  - Robots: robots/index.md
+  - ROSCon Talks: roscon-talks/index.md
+  - General Tutorials: general-tutorials/index.md
+  - Plugin Tutorials: plugin-tutorials/index.md
+  - Configuration: configuration-guide/index.md
+  - Tuning: tuning-guide/index.md
+  - Navigation Plugins: navigation-plugins/index.md
+  - Migration: migration-guides/index.md
+  - Commander API: commander-api/index.md
+  - API Docs: api-docs/index.md
+  - Roadmaps: roadmaps/index.md

@@ -1,0 +1,15 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python / MkDocs
+__pycache__/
+*.pyc
+.venv/
+site/
+.cache/
+
+# Local image vendor (optional, large)
+assets/images/
