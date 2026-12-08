@@ -1,4 +1,5 @@
-参考仓库：https://github.com/santaSunRay/nav2-docs-zh
+参考仓库：https://github.com/santaSunRay/nav2-docs-zh。
+建议直接下载根目录下的nav2-docs-zh.pdf
 
 # Nav2 中文参考文档
 

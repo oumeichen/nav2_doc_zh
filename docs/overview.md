@@ -66,37 +66,38 @@ Nav2 的预期输入包括：符合 [REP-105](https://www.ros.org/reps/rep-0105.
 
 Nav2 可在多个 ROS 2 发行版中使用，支持级别有所不同：
 
-| Rolling Ridley — 开发中（Development） | Kilted Kaiju — 积极支持（Active Support） |
-| --- | --- |
-| 
-
-<img src="https://docs.nav2.org/rolling/assets/distro_graphics/rolling.png" alt="rolling.png" width="800">
-
- | 
-
-<img src="https://docs.nav2.org/rolling/assets/distro_graphics/kilted.png" alt="kilted.png" width="800">
-
- |
-| **Jazzy Jalisco** — 积极支持（Active Support） | **Iron Irwini** — 已终止支持（End of Life） |
-| 
-
-<img src="https://docs.nav2.org/rolling/assets/distro_graphics/jazzy.png" alt="jazzy.png" width="800">
-
- | 
-
-<img src="https://docs.nav2.org/rolling/assets/distro_graphics/iron.png" alt="iron.png" width="800">
-
- |
-| **Humble Hawksbill** — 维护中（Maintained） | **Galactic Geochelone** — 已终止支持（End of Life） |
-| 
-
-<img src="https://docs.nav2.org/rolling/assets/distro_graphics/humble.png" alt="humble.png" width="800">
-
- | 
-
-<img src="https://docs.nav2.org/rolling/assets/distro_graphics/galactic.png" alt="galactic.png" width="800">
-
- |
+<div class="distro-grid">
+<div class="distro-card">
+<div class="name">Rolling Ridley</div>
+<div class="status">开发中（Development）</div>
+<img src="https://docs.nav2.org/rolling/assets/distro_graphics/rolling.png" alt="rolling.png" style="max-width:100%;height:auto">
+</div>
+<div class="distro-card">
+<div class="name">Kilted Kaiju</div>
+<div class="status">积极支持（Active Support）</div>
+<img src="https://docs.nav2.org/rolling/assets/distro_graphics/kilted.png" alt="kilted.png" style="max-width:100%;height:auto">
+</div>
+<div class="distro-card">
+<div class="name">Jazzy Jalisco</div>
+<div class="status">积极支持（Active Support）</div>
+<img src="https://docs.nav2.org/rolling/assets/distro_graphics/jazzy.png" alt="jazzy.png" style="max-width:100%;height:auto">
+</div>
+<div class="distro-card">
+<div class="name">Iron Irwini</div>
+<div class="status">已终止支持（End of Life）</div>
+<img src="https://docs.nav2.org/rolling/assets/distro_graphics/iron.png" alt="iron.png" style="max-width:100%;height:auto">
+</div>
+<div class="distro-card">
+<div class="name">Humble Hawksbill</div>
+<div class="status">维护中（Maintained）</div>
+<img src="https://docs.nav2.org/rolling/assets/distro_graphics/humble.png" alt="humble.png" style="max-width:100%;height:auto">
+</div>
+<div class="distro-card">
+<div class="name">Galactic Geochelone</div>
+<div class="status">已终止支持（End of Life）</div>
+<img src="https://docs.nav2.org/rolling/assets/distro_graphics/galactic.png" alt="galactic.png" style="max-width:100%;height:auto">
+</div>
+</div>
 
 ## 相关项目（Related Projects）
 
